@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="img/logo.png" rel="icon">
+    <title>his</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo-his.png" alt="Logo Portfolio" class="logo-img">
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#events" class="nav-link">Événements</a></li>
+                <li class="nav-item"><a href="#courses" class="nav-link">Cours</a></li>
+                <li class="nav-item"><a href="#grades" class="nav-link">Notes</a></li>
+                <li class="nav-item"><a href="#schedule" class="nav-link">Emploi du Temps</a></li>
+                <li class="nav-item">
+                    <button class="theme-toggle" id="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+                <li class="nav-item profile-dropdown">
+                    <div class="profile-trigger">
+                        <img src="img/user.png" alt="Profil Utilisateur" class="profile-img">
+                    </div>
+                    <ul class="dropdown-menu">
+                        <li><a href="#profile"><i class="fas fa-user-edit"></i> Modifier Profil</a></li>
+                        <li><a href="#logout"><i class="fas fa-sign-out-alt"></i> Se Déconnecter</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- Événements Section -->
+        <section id="events" class="section">
+            <div class="container">
+                <h2 class="section-title">Événements</h2>
+                <div class="events-grid">
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="img/event1.jpg" alt="Event 1" class="clickable-image">
+                        </div>
+                        <div class="event-content">
+                            <h3>Conférence sur l'IA</h3>
+                            <p class="event-date">15 Octobre 2023</p>
+                            <p>Une conférence sur les dernières avancées en intelligence artificielle et apprentissage automatique.</p>
+                            <a href="#" class="btn">En savoir plus</a>
+                        </div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="img/event1.jpg" alt="Event 2" class="clickable-image">
+                        </div>
+                        <div class="event-content">
+                            <h3>Workshop Développement Web</h3>
+                            <p class="event-date">22 Octobre 2023</p>
+                            <p>Un atelier pratique sur les technologies modernes du développement web frontend et backend.</p>
+                            <a href="#" class="btn">En savoir plus</a>
+                        </div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-image">
+                            <img src="img/event1.jpg" alt="Event 3" class="clickable-image">
+                        </div>
+                        <div class="event-content">
+                            <h3>Hackathon Étudiant</h3>
+                            <p class="event-date">5-6 Novembre 2023</p>
+                            <p>Participez à notre hackathon de 24 heures pour développer des solutions innovantes.</p>
+                            <a href="#" class="btn">En savoir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cours Section -->
+        <section id="courses" class="section">
+            <div class="container">
+                <h2 class="section-title">Cours</h2>
+                <div class="courses-container">
+                    <div class="course-category">
+                        <h3>Semestre 1</h3>
+                        <div class="course-list">
+                            <div class="course-item">
+                                <h4>Programmation Web</h4>
+                                <p>Introduction aux technologies web modernes: HTML5, CSS3, JavaScript</p>
+                                <a href="#" class="btn btn-outline">Voir le contenu</a>
+                            </div>
+                            <div class="course-item">
+                                <h4>Base de Données</h4>
+                                <p>Conception et implémentation de bases de données relationnelles</p>
+                                <a href="#" class="btn btn-outline">Voir le contenu</a>
+                            </div>
+                            <div class="course-item">
+                                <h4>Réseaux</h4>
+                                <p>Fondamentaux des réseaux informatiques et protocoles de communication</p>
+                                <a href="#" class="btn btn-outline">Voir le contenu</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-category">
+                        <h3>Semestre 2</h3>
+                        <div class="course-list">
+                            <div class="course-item">
+                                <h4>Intelligence Artificielle</h4>
+                                <p>Introduction aux algorithmes d'intelligence artificielle и machine learning</p>
+                                <a href="#" class="btn btn-outline">Voir le contenu</a>
+                            </div>
+                            <div class="course-item">
+                                <h4>Sécurité Informatique</h4>
+                                <p>Principes de sécurité des systèmes d'information et cybersécurité</p>
+                                <a href="#" class="btn btn-outline">Voir le contenu</a>
+                            </div>
+                            <div class="course-item">
+                                <h4>Développement Mobile</h4>
+                                <p>Création d'applications mobiles natives et hybrides</p>
+                                <a href="#" class="btn btn-outline">Voir le contenu</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notes Section -->
+        <section id="grades" class="section">
+            <div class="container">
+                <h2 class="section-title">Notes</h2>
+                <div class="grades-container">
+                    <div class="semester-grades">
+                        <h3>Semestre 1</h3>
+                        <div class="grades-table">
+                            <div class="table-header">
+                                <span>Matière</span>
+                                <span>Note</span>
+                                <span>Moyenne</span>
+                            </div>
+                            <div class="table-row">
+                                <span>Programmation Web</span>
+                                <span>15.5/20</span>
+                                <span>14.2</span>
+                            </div>
+                            <div class="table-row">
+                                <span>Base de Données</span>
+                                <span>13.0/20</span>
+                                <span>12.8</span>
+                            </div>
+                            <div class="table-row">
+                                <span>Réseaux</span>
+                                <span>17.0/20</span>
+                                <span>16.5</span>
+                            </div>
+                            <div class="table-row total">
+                                <span>Moyenne Semestre</span>
+                                <span></span>
+                                <span>14.5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="semester-grades">
+                        <h3>Semestre 2</h3>
+                        <div class="grades-table">
+                            <div class="table-header">
+                                <span>Matière</span>
+                                <span>Note</span>
+                                <span>Moyenne</span>
+                            </div>
+                            <div class="table-row">
+                                <span>Intelligence Artificielle</span>
+                                <span>14.5/20</span>
+                                <span>-</span>
+                            </div>
+                            <div class="table-row">
+                                <span>Sécurité Informatique</span>
+                                <span>16.0/20</span>
+                                <span>-</span>
+                            </div>
+                            <div class="table-row">
+                                <span>Développement Mobile</span>
+                                <span>15.0/20</span>
+                                <span>-</span>
+                            </div>
+                            <div class="table-row total">
+                                <span>Moyenne Semestre</span>
+                                <span></span>
+                                <span>-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emploi du Temps Section -->
+        <section id="schedule" class="section">
+            <div class="container">
+                <h2 class="section-title">Emploi du Temps</h2>
+                <div class="schedule-container">
+                    <div class="schedule-nav">
+                        <button class="schedule-btn active" data-day="lundi">Lundi</button>
+                        <button class="schedule-btn" data-day="mardi">Mardi</button>
+                        <button class="schedule-btn" data-day="mercredi">Mercredi</button>
+                        <button class="schedule-btn" data-day="jeudi">Jeudi</button>
+                        <button class="schedule-btn" data-day="vendredi">Vendredi</button>
+                    </div>
+                    <div class="schedule-content">
+                        <div class="day-schedule active" id="lundi">
+                            <div class="time-slot">
+                                <span class="time">8h30 - 10h00</span>
+                                <span class="course">Programmation Web</span>
+                                <span class="room">Salle A12</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">10h15 - 12h00</span>
+                                <span class="course">Base de Données</span>
+                                <span class="room">Salle B07</span>
+                            </div>
+                            <div class="time-slot">
+                                <span class="time">13h30 - 15h00</span>
+                                <span class="course">Projet Tutoré</span>
+                                <span class="room">Labo Info</span>
+                            </div>
+                        </div>
+                        <div class="day-schedule" id="mardi">
+                            <!-- Content for Tuesday -->
+                        </div>
+                        <div class="day-schedule" id="mercredi">
+                            <!-- Content for Wednesday -->
+                        </div>
+                        <div class="day-schedule" id="jeudi">
+                            <!-- Content for Thursday -->
+                        </div>
+                        <div class="day-schedule" id="vendredi">
+                            <!-- Content for Friday -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+   
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#events">Événements</a></li>
+                    <li class="nav-item"><a href="#courses">Cours</a></li>
+                    <li class="nav-item"><a href="#grades">Notes</a></li>
+                    <li class="nav-item"><a href="#schedule">Emploi du Temps</a></li>
+                    <li class="nav-item"><a href="#contact">Contact</a></li>
+                </ul>
+                
+                <div class="social-links">
+                   <a href="#" class="social-link" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="social-link" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+             <p class="copyright">&copy; HIS | all rights reserved</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
